@@ -299,11 +299,6 @@ python -m unittest disk-cleanup.tests.test_e2e -v
 
 工具版本和系统入口变化时，先检查本机帮助及官方资料，再更新对应参考。贡献修改时运行相关测试，并核实是否改变授权范围或数据保留规则。
 
-## 制作人
-
-项目发起与维护：[QHDSM](https://github.com/QHDSM)  
-撰稿人：OpenAI Codex
-
 ## 许可证
 
 [MIT](LICENSE)，Copyright (c) 2026 QHDSM。
